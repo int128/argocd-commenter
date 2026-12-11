@@ -9,7 +9,7 @@
 #   - all
 registries:
 - type: standard
-  ref: v4.595.0  # renovate: depName=aquaproj/aqua-registry
+  ref: v4.596.0  # renovate: depName=aquaproj/aqua-registry
 packages:
 - name: kubernetes-sigs/kustomize@kustomize/v5.8.3
 - name: helm/helm@v4.3.2
