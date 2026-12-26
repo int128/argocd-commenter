@@ -14,4 +14,4 @@ on:
 
 jobs:
   validate:
-    uses: int128/renovate-config-validator-workflow/.github/workflows/validate.yaml@f2a48d23ee116b8f7a5aa1dcdb108ecbd78c62a6 # main
+    uses: int128/renovate-config-validator-workflow/.github/workflows/validate.yaml@8309a749d296730cf6a56bbc56b6a3dce30eecbe # main
